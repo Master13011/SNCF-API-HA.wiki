@@ -1,4 +1,4 @@
-`type: markdown
+type: markdown
 title: Trains XX ⇄ XX
 content: |-
   ### 🚄 Départs XX → XX
@@ -33,4 +33,3 @@ content: |-
     {% set st = "🚨 Retard: " ~ r ~ " min" if r > 0 else "✅ À l'heure" %}
     **{{ s }} - {{ name }} - {{ st }}**
   {% endfor %}
-`
